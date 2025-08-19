@@ -1,2 +1,2 @@
-# hello-github
-My first repo
+# Hello GitHub
+This is my first repository.

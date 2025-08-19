@@ -1,4 +1,4 @@
 # Hello GitHub
 This is my first repository.
 
-I'm Learning how to use GitHub
+Added this line on August 19, 2025 — practicing commits!
